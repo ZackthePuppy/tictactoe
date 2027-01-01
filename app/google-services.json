@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "214922621396",
+    "firebase_url": "https://tictactoe-a578e-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "tictactoe-a578e",
+    "storage_bucket": "tictactoe-a578e.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:214922621396:android:9943d0527fb3f930042641",
+        "android_client_info": {
+          "package_name": "com.zackthepuppy.tictactoe"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA9IfCifZ6SpTr6BOJg2BksjuBUaCg8bRk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

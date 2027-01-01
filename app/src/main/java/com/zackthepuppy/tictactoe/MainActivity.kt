@@ -21,7 +21,7 @@ class MainActivity : ComponentActivity() {
     }
 }
 
-enum class Screen { MENU, PLAY, LOCAL, CPU, OPTIONS }
+enum class Screen { MENU, PLAY, LOCAL, CPU, ONLINE, OPTIONS }
 enum class Difficulty { EASY, MEDIUM, HARD }
 
 @Composable
@@ -55,6 +55,7 @@ fun App() {
                     playerName = settings.name,
                     onBack = { goTo(Screen.MENU) }
                 )
+                Screen.ONLINE -> OnlineScreen(settings.name, onBack = { goTo(Screen.MENU) })
                 Screen.OPTIONS -> OptionsScreen(settings, {
                     settings = it
                     saveSettings(context, it)

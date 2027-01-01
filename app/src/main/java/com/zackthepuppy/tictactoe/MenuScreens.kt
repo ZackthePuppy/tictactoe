@@ -28,7 +28,7 @@ fun PlayMenu(goTo: (Screen) -> Unit) {
     MenuLayout("Play") {
         MenuButton("Local (2 players)") { goTo(Screen.LOCAL) }
         MenuButton("vs CPU") { goTo(Screen.CPU) }
-        MenuButton("Multiplayer (coming soon)", enabled = false) { }
+        MenuButton("Multiplayer (online)") { goTo(Screen.ONLINE) }
         MenuButton("Back") { goTo(Screen.MENU) }
     }
 }
